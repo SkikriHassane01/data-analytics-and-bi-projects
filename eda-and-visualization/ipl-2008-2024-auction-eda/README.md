@@ -1,45 +1,32 @@
-# Exploratory Data Analysis (EDA) of IPL Dataset
+# IPL Dataset Exploratory Data Analysis
 
-## 📌 Project Overview
-This project performs **Exploratory Data Analysis (EDA)** on the **Indian Premier League (IPL) dataset** to uncover insights and trends in the league's matches from 2008 to 2020. IPL is the world's top cricket league, and this analysis provides an in-depth look at match results, team performance, and key statistics using data visualization techniques.
+Exploratory data analysis (EDA) notebook and dataset documentation examining Indian Premier League (IPL) records and trends.
 
-## 📂 Dataset Information
-The dataset used in this analysis includes historical IPL match records. The main dataset contains details such as:
-- **Match ID**
-- **Season & Date**
-- **Teams & Venue**
-- **Toss Details**
-- **Match Winner**
-- **Player of the Match**
-- **Umpires & More**
-
-## 📊 Exploratory Data Analysis (EDA) Steps
-This project follows a structured approach to analyze the IPL dataset:
-1. **Data Loading & Cleaning** - Handling missing values, checking data types, and preparing the dataset for analysis.
-2. **Basic Statistics & Insights** - Understanding the structure of the dataset, summary statistics, and unique values.
-3. **Match Analysis** - Analyzing team performances, home/away trends, and winning patterns.
-4. **Toss Decisions & Match Outcomes** - Evaluating how toss-winning teams perform in matches.
-5. **Top Performers** - Identifying top players and their impact on match results.
-6. **Data Visualization** - Using **Seaborn**, **Matplotlib**, and **Plotly** to create insightful graphs and charts.
-
-## 📈 Key Findings
-- Certain teams have dominated the league across multiple seasons.
-- Toss decisions have a noticeable impact on match outcomes.
-- Player of the Match awards are concentrated among a few key players.
-- Some stadiums and venues provide a home advantage to teams.
-
-## 🚀 How to Run the Notebook
-1. Clone this repository or download the notebook.
-2. Install the required dependencies using:
-   ```bash
-   pip install pandas numpy matplotlib seaborn plotly
-   ```
-3. Open the notebook and run the cells in order.
-4. Ensure the dataset is available in the correct directory before running.
-
-## 📌 Conclusion
-This IPL EDA project offers valuable insights into match trends and player performance. The findings can be useful for cricket enthusiasts, analysts, and fantasy league players to understand the game better.
+![Python](https://img.shields.io/badge/Python-EDA-3776AB?style=flat-square&logo=python&logoColor=fff)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=fff)
 
 ---
-Feel free to explore the notebook and contribute with improvements or additional analyses! 🎯
 
+## Overview
+
+This project performs EDA on `Data/ipl_dataset.csv` inside `ExperimentalPhase/explore-ipl-dataset-with-eda-and-plots.ipynb`, with column/dataset notes documented in `Data/Description.md`. It investigates league statistics, match/player distributions, and visual trends.
+
+## Key Contents
+
+| Path | Description |
+| :--- | :--- |
+| `ExperimentalPhase/explore-ipl-dataset-with-eda-and-plots.ipynb` | EDA and plotting notebook |
+| `Data/ipl_dataset.csv` | IPL CSV dataset |
+| `Data/Description.md` | Dataset description and field notes |
+| `LICENSE` | Apache 2.0 license |
+
+## How to Run
+
+```bash
+pip install jupyter pandas numpy matplotlib seaborn
+jupyter notebook ExperimentalPhase/explore-ipl-dataset-with-eda-and-plots.ipynb
+```
+
+---
+
+[← Back to Data Analytics & BI Projects](../../README.md)

@@ -1,223 +1,53 @@
 # Bank Loan Analysis Dashboard
 
-## 1. Power Bi
+Multi-tool bank loan analytics project delivering Summary, Overview, and Details views across **Power BI**, **Tableau**, **Excel**, and **MS SQL Server**.
 
-### Summary Dashboard
-![summary Deashbord](images/power_bi_Summary.png)
-
-### Overview Dashboard
-![Overview Deashbord](images/power_bi_Overview.png)
-
-### Details Dashboard
-![Overview Dashboard](images/power_bi_Details.png)
-
-
-## 2. Tableau
-
-### Summary Dashboard
-![summary Deashbord](images/Tableau_Summary.png)
-
-### Overview Dashboard
-![Overview Deashbord](images/Tableau_Overview.png)
-
-
-## 1.Excel
-
-### Summary Dashboard
-![summary Deashbord](images/summary.png)
-
-### Overview Dashboard
-![Overview Deashbord](images/Overview.png)
-
-
-
-
-## Project Overview
-
-This Excel dashboard project provides comprehensive insights into bank lending operations, enabling data-driven decision-making through visual analytics of loan portfolio performance, borrower profiles, and key financial metrics.
-
-## 🎯 Project Objectives
-
-The primary goal is to create an interactive reporting system that helps banking institutions:
-- Monitor lending activities and performance in real-time
-- Assess loan portfolio health and quality
-- Identify trends and patterns in borrower behavior
-- Make informed decisions about lending strategies
-- Track key performance indicators (KPIs) across different dimensions
-
-## 📁 Dataset Information
-
-**Data Source:** `bank_loan_data` table
-
-The dataset contains comprehensive loan information including:
-- **Borrower Details:** Employment length, job title, annual income, home ownership status
-- **Loan Characteristics:** Loan amount, interest rate, term, purpose, grade/sub-grade
-- **Financial Metrics:** DTI ratio, installment amount, total payment received
-- **Temporal Data:** Issue date, last payment date, last credit pull date
-- **Geographic Data:** Address state
-- **Status Information:** Loan status, verification status
-
-## 🏗️ Dashboard Architecture
-
-The project consists of **three interconnected dashboards**, each serving a specific analytical purpose:
-
-### Dashboard 1: SUMMARY
-A high-level executive dashboard focusing on critical KPIs and loan quality metrics.
-
-### Dashboard 2: OVERVIEW  
-Visual analytics dashboard showing trends and distributions across multiple dimensions.
-
-### Dashboard 3: DETAILS
-Comprehensive data table providing granular access to all loan records and attributes.
+![Power BI](https://img.shields.io/badge/Power_BI-.pbix-F2C811?style=flat-square&logo=powerbi&logoColor=000)
+![Tableau](https://img.shields.io/badge/Tableau-.twb-E97627?style=flat-square&logo=tableau&logoColor=fff)
+![Excel](https://img.shields.io/badge/Excel-.xlsx-217346?style=flat-square&logo=microsoftexcel&logoColor=fff)
+![MS SQL](https://img.shields.io/badge/SQL_Server-.sql-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=fff)
 
 ---
 
-## 📈 Dashboard 1: SUMMARY
+## Overview
 
-### Key Performance Indicators (KPIs)
+This project analyzes loan portfolio records from `Data/financial_loan.csv` using SQL queries for KPI validation and three separate BI front-ends. It includes exported dashboard screenshots for Power BI, Tableau, and Excel so you can review each view before opening the workbooks.
 
-#### Primary Metrics:
-1. **Total Loan Applications**
-   - Overall count of loan applications
-   - Month-to-Date (MTD) applications
-   - Month-over-Month (MoM) growth rate
+## Dashboard Previews
 
-2. **Total Funded Amount**
-   - Total disbursed loan amount
-   - MTD funded amount
-   - MoM change tracking
+### Power BI
+![Power BI Summary](images/power_bi_Summary.png)
+![Power BI Overview](images/power_bi_Overview.png)
+![Power BI Details](images/power_bi_Details.png)
 
-3. **Total Amount Received**
-   - Cumulative repayments from borrowers
-   - MTD collections
-   - MoM variation analysis
+### Tableau
+![Tableau Summary](images/Tableau_Summary.png)
+![Tableau Overview](images/Tableau_Overview.png)
 
-4. **Average Interest Rate**
-   - Portfolio-wide average interest rate
-   - MTD average rate
-   - MoM rate fluctuations
+### Excel
+![Excel Summary](images/summary.png)
+![Excel Overview](images/Overview.png)
 
-5. **Average Debt-to-Income Ratio (DTI)**
-   - Mean DTI across all borrowers
-   - MTD average DTI
-   - MoM DTI trends
+## Key Contents
 
-### Good Loan vs Bad Loan Analysis
+| Path | Description |
+| :--- | :--- |
+| `Data/financial_loan.csv` | Source loan dataset |
+| `powerbi_file/Bank_Loan_PowerBi.pbix` | Power BI Desktop workbook (Summary, Overview, Details) |
+| `tableau_file/Bank_Loan_Tableau.twb` | Tableau workbook (Summary, Overview) |
+| `excel_file/financial_loan_project.xlsx` | Excel workbook and dashboard sheets |
+| `querys/MS_Sql_querys.sql` | MS SQL Server analysis queries |
+| `querys/querys_ms_sql_server.docx` | Accompanying SQL query documentation |
+| `images/` | Exported dashboard screenshots (7 PNG files) |
+| `LICENSE` | Project license |
 
-#### Good Loan Metrics:
-**Definition:** Loans with status "Fully Paid" or "Current"
+## How to Open
 
-- Good Loan Application Percentage
-- Total Good Loan Applications
-- Good Loan Funded Amount
-- Good Loan Total Received Amount
-
-#### Bad Loan Metrics:
-**Definition:** Loans with status "Charged Off"
-
-- Bad Loan Application Percentage
-- Total Bad Loan Applications
-- Bad Loan Funded Amount
-- Bad Loan Total Received Amount
-
-### Loan Status Grid View
-Detailed breakdown by loan status showing:
-- Total Loan Applications
-- Total Funded Amount
-- Total Amount Received
-- MTD Funded Amount
-- MTD Amount Received
-- Average Interest Rate
-- Average DTI
+- **Power BI:** Open `powerbi_file/Bank_Loan_PowerBi.pbix` in Power BI Desktop and point the data source to `Data/financial_loan.csv` if prompted.
+- **Tableau:** Open `tableau_file/Bank_Loan_Tableau.twb` in Tableau Desktop/Public and reconnect `Data/financial_loan.csv` if needed.
+- **Excel:** Open `excel_file/financial_loan_project.xlsx` in Microsoft Excel.
+- **SQL Server:** Import `Data/financial_loan.csv` into SQL Server, then run `querys/MS_Sql_querys.sql`.
 
 ---
 
-## 📊 Dashboard 2: OVERVIEW
-
-### Visual Analytics Components
-
-#### 1. Monthly Trends by Issue Date (Line Chart)
-**Purpose:** Track lending activity over time
-- **Metrics:** Total Loan Applications, Total Funded Amount, Total Amount Received
-- **Insight:** Identify seasonality and long-term trends
-
-#### 2. Regional Analysis by State (Filled Map)
-**Purpose:** Geographic distribution of lending activity
-- **Metrics:** Applications, Funded Amount, Amount Received by state
-- **Insight:** Identify high-activity regions and regional disparities
-
-#### 3. Loan Term Analysis (Donut Chart)
-**Purpose:** Distribution of loans by repayment period
-- **Segments:** 36 months, 60 months
-- **Insight:** Understand borrower preferences for loan duration
-
-#### 4. Employee Length Analysis (Bar Chart)
-**Purpose:** Impact of employment stability on lending
-- **Categories:** Employment duration ranges (e.g., <1 year, 1 year, 5 years, 10+ years)
-- **Insight:** Correlation between job stability and loan applications
-
-#### 5. Loan Purpose Breakdown (Bar Chart)
-**Purpose:** Why borrowers seek loans
-- **Categories:** Debt consolidation, credit card refinancing, home improvement, etc.
-- **Insight:** Primary drivers of loan demand
-
-#### 6. Home Ownership Analysis (Tree Map)
-**Purpose:** Lending patterns by housing status
-- **Categories:** Own, Rent, Mortgage
-- **Insight:** How home ownership impacts loan applications and amounts
-
----
-
-## 🔍 Dashboard 3: DETAILS
-
-A comprehensive data grid providing:
-- Complete loan-level details
-- All attributes from the source dataset
-- Filtering and sorting capabilities
-- Export functionality for deeper analysis
-
----
-
-## 📊 Key Metrics Definitions
-
-| Metric | Definition | Business Significance |
-|--------|------------|----------------------|
-| **DTI Ratio** | Monthly debt payments ÷ Monthly income | Measures borrower's ability to handle additional debt |
-| **Interest Rate** | Annual cost of borrowing (%) | Determines loan profitability and competitiveness |
-| **Loan Status** | Current state (Fully Paid, Current, Charged Off) | Indicates loan performance and risk |
-| **Grade/Sub-Grade** | Risk classification | Used for pricing and risk management |
-| **Verification Status** | Whether borrower info is verified | Affects data reliability and risk assessment |
-
----
-
-## 📋 Data Dictionary
-
-### Key Fields
-
-- **Loan ID:** Unique identifier for each loan
-- **Address State:** Borrower's geographic location
-- **Employee Length:** Duration of current employment
-- **Grade/Sub-Grade:** Risk classification (A-G with sub-classifications)
-- **Home Ownership:** Borrower's housing status
-- **Issue Date:** Loan origination date
-- **Loan Status:** Current loan state
-- **Purpose:** Reason for borrowing
-- **Term:** Loan duration (months)
-- **Annual Income:** Borrower's yearly earnings
-- **Loan Amount:** Principal borrowed
-- **Installment:** Fixed monthly payment
-- **Total Payment:** Cumulative amount received from borrower
-
----
-
-## 🎓 Domain Knowledge
-
-### Loan Lifecycle
-1. Application submission
-2. Identity and credit verification
-3. Income and employment verification
-4. Risk assessment
-5. Approval/denial decision
-6. Fund disbursement
-7. Repayment monitoring
-8. Loan closure or default management
+[← Back to Data Analytics & BI Projects](../../README.md)

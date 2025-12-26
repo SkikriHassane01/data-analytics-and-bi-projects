@@ -1,39 +1,30 @@
-# E-commerce Sales Analysis Dashboard
+# E-Commerce Sales Power BI Dashboard
 
-![Screenshot 2024-03-04 002626](https://github.com/AdityaPatil100/Power-Bi-projects/assets/86911300/3860ee67-5c34-4520-92dd-901c34b3cacb)
+Interactive **Power BI** dashboard workbook for analyzing e-commerce sales performance across geography, time, and product categories.
 
-A comprehensive Power BI dashboard designed to analyze e-commerce sales performance across various dimensions including geography, time, and product categories.
+![Power BI](https://img.shields.io/badge/Power_BI-.pbix-F2C811?style=flat-square&logo=powerbi&logoColor=000)
 
-## Project Overview
+![E-Commerce Sales Dashboard Screenshot](https://github.com/AdityaPatil100/Power-Bi-projects/assets/86911300/3860ee67-5c34-4520-92dd-901c34b3cacb)
 
-This project visualizes key performance indicators (KPIs) and sales trends for an e-commerce business. The dashboard provides actionable insights into profitability, customer behavior, and regional sales distribution to help drive data-driven decision-making.
+---
 
-## Key Features
+## Overview
 
-* **KPI Tracking:** Real-time visibility of Sum of Amount (438K), Total Profit (37K), Quantity Sold (5615), and Average Order Value (121K).
-* **Monthly Profit Analysis:** A bar chart showing profit fluctuations throughout the year, highlighting seasonal trends and loss-making months (e.g., May and July).
-* **Regional Performance:** Breakdown of sales by state, identifying Maharashtra and Madhya Pradesh as top-performing regions.
-* **Product Insights:** * **Category Analysis:** Sales distribution across Clothing, Electronics, and Furniture.
-* **Sub-Category Profitability:** Detailed view of profit margins for specific items like Printers, Bookcases, and Accessories.
+This folder contains the `E-commerce.pbix` Power BI workbook visualizing e-commerce KPIs and sales trends across categories, dates, and regions.
 
+## Key Contents
 
-* **Customer Analysis:** Identification of top customers by total spend (e.g., Harivansh, Madhav).
-* **Interactive Filters:** Slicers for Quarter (Q1-Q4) and State to drill down into specific data segments.
+| Path | Description |
+| :--- | :--- |
+| `E-commerce.pbix` | Power BI Desktop dashboard file |
+| `LICENSE` | Apache 2.0 license |
 
-## Tech Stack
+## How to Open
 
-* **Power BI Desktop:** Used for data transformation (Power Query), modeling, and visualization.
-* **Dataset:** E-commerce sales records including transaction details, customer names, and geographic data.
+1. Download or clone the repository.
+2. Open `E-commerce.pbix` in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (Windows).
+3. Interact with report filters, slicers, and cross-filtered visuals directly inside Power BI Desktop.
 
-## Visualizations Included
+---
 
-1. **Donut Charts:** Sum of Quantity by Payment Mode and Category.
-2. **Bar & Column Charts:** Profit by Month, Amount by State, and Profit by Sub-Category.
-3. **Cards:** High-level summary of total sales metrics.
-4. **Slicers:** Time-based and regional filters for interactive reporting.
-
-## How to Use
-
-1. Clone the repository.
-2. Open the `.pbix` file using **Power BI Desktop**.
-3. Interact with the filters on the top right to explore specific quarters or states.
+[← Back to Data Analytics & BI Projects](../../README.md)
